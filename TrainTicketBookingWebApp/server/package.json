@@ -1,0 +1,20 @@
+{
+  "name": "train-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "bcrypt": "5.1.1",
+    "connect-sqlite3": "0.9.16",
+    "cors": "2.8.5",
+    "dayjs": "1.11.13",
+    "express": "4.21.2",
+    "express-session": "1.18.2",
+    "morgan": "1.10.1",
+    "passport": "0.7.0",
+    "passport-local": "1.0.0",
+    "speakeasy": "2.0.0",
+    "sqlite3": "5.1.7"
+  }
+}
